@@ -16,10 +16,8 @@ Rust types, validation and query parsing for the [buildingSMART openCDE APIs](ht
 
 ## Example
 
-```toml
-[dependencies]
-opencde = { git = "https://github.com/Apibim-com/opencde-rs" }
-serde_json = "1"
+```bash
+cargo add opencde serde_json
 ```
 
 ```rust
@@ -37,7 +35,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 }
 ```
 
-[`examples/filter_to_sql.rs`](examples/filter_to_sql.rs) turns a filter into SQL in which every value is a parameter.
+[`examples/filter_to_sql.rs`](https://github.com/Apibim-com/opencde-rs/blob/main/examples/filter_to_sql.rs) turns a filter into SQL in which every value is a parameter.
 
 ## What the crate does not do
 
@@ -75,6 +73,6 @@ The scenarios in `tests/documents.rs` follow the flows of [Dangl.OpenCDE](https:
 
 ## License
 
-[Apache License 2.0](LICENSE). Unless you state otherwise, any contribution you submit is under the same license, as section 5 of the license says.
+[Apache License 2.0](https://github.com/Apibim-com/opencde-rs/blob/main/LICENSE). Unless you state otherwise, any contribution you submit is under the same license, as section 5 of the license says.
 
 This is an independent project by [Apibim](https://apibim.com). It is not certified or endorsed by buildingSMART.
