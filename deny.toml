@@ -1,0 +1,15 @@
+[graph]
+all-features = true
+
+[licenses]
+allow = ["Apache-2.0", "MIT", "Unicode-3.0"]
+unused-allowed-license = "allow"
+
+[bans]
+wildcards = "deny"
+# C libraries and the tools that build them.
+deny = [{ crate = "cc" }, { crate = "cmake" }, { crate = "bindgen" }, { crate = "pkg-config" }]
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
